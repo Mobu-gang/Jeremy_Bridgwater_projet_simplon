@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <title>Ventes janvier 2022</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      color: #222;
+    }
+
+    table {
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th, td {
+      border: 1px solid #999;
+      padding: 6px 14px;
+    }
+
+    th {
+      background: #ddd;
+    }
+
+    .barre {
+      display: inline-block;
+      height: 16px;
+      background: steelblue;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Ventes — janvier 2022</h1>
+  <p>Chiffre d'affaires total : <strong>44 825 €</strong></p>
+
+  <h2>Par produit</h2>
+  <table>
+    <tr><th>Produit</th><th>Quantité</th><th>CA (€)</th></tr>
+    <tr><td>Produit A</td><td>1750</td><td>17 500</td></tr>
+    <tr><td>Produit B</td><td>1055</td><td>15 825</td></tr>
+    <tr><td>Produit C</td><td>575</td><td>11 500</td></tr>
+  </table>
+
+  <h2>Graphique CA</h2>
+  <p>Produit A &nbsp;<span class="barre" style="width:350px"></span> 17 500 €</p>
+  <p>Produit B &nbsp;<span class="barre" style="width:316px"></span> 15 825 €</p>
+  <p>Produit C &nbsp;<span class="barre" style="width:230px"></span> 11 500 €</p>
+
+</body>
+</html>
